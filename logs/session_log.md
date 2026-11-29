@@ -2160,4 +2160,4 @@ The light week existed to absorb the 11/15 RPE-10 run, and 9 days off did that. 
 | **Thu 11/26** | **Easy + 6 strides, TREADMILL — ✅ DONE** | 07:49. 7.37 km (belt, confirmed) / 55:50 · HR 141 avg / 165 max · km 6–7 drifted 150–152 (max 158) · first 2 km max 146 · **easy cadence 158–164 (under 166)** · **RPE 6 (RPE-10 streak broken)** · shin clean #68 · calf/quad 1 · bike 0 · 2750 kcal / 180 g P / creatine Y → `logs/sessions/2026-11-26_run.md`. Fri bike VO2 #1 green. |
 | Fri 11/27 | 🚲 BIKE VO2 #1 AM — **bike only** (gym moved to Wed) | 4×4 min @ RPE 9, 3 min easy · log watts per rep · **STAGED** → `logs/sessions/2026-11-27_bike.md` |
 | Sat 11/28 | REST | — |
-| Sun 11/29 | Long easy 8 k | HR ≤150 the whole run |
+| Sun 11/29 | **Gym #11 upper — STAGED (user)** + long easy 8 k | Bench **30** 4×8 · LPD 30 4×10 · Incline 8/DB 3×10 · Row **27.5** 3×12 · Tib 6.8 **3×18** · HKR 3×14 → `logs/sessions/2026-11-29_gym_upper.md` · 8 k HR ≤150 the whole run, if run |
