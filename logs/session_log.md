@@ -2161,3 +2161,18 @@ The light week existed to absorb the 11/15 RPE-10 run, and 9 days off did that. 
 | Fri 11/27 | 🚲 BIKE VO2 #1 AM — **bike only** (gym moved to Wed) | 4×4 min @ RPE 9, 3 min easy · log watts per rep · **STAGED** → `logs/sessions/2026-11-27_bike.md` |
 | Sat 11/28 | REST | — |
 | Sun 11/29 | **Gym #11 upper — DONE (user)** | 10:00→11:15. **Bench 30** 4×8 (8/8/8/7.5) · LPD 30 4×10 (7/6/6/6.5) **gate MET** · Incline 8/DB 3×10 (8/8/7.5) · **Row 27.5** 3×12 (7/7/7) **gate MET** · Tib 6.8 3×18 (7/7/7) · HKR 3×14 (7/7/7) **gate MET**. **20 sets · 3757 kg (Block 4 best) · avg RPE 7.18** · retro 7 · no pain → **shin clean #69** · kcal/protein not tracked · creatine Y · bike 0. **Next session bumps:** Bench **HOLD 30** · LPD **↑ 32.5** · Incline **HOLD 8/DB** · Row **↑ 30** · Tib **6.8 3×20** · HKR **↑ 3×16**. Sun 8 k: not reported. Fri bike VO2 #1: unreported. → `logs/sessions/2026-11-29_gym_upper.md` |
+
+## BLOCK 4 — CYCLE 1 · TEST WEEK — Mon Nov 30 → Sun Dec 6 · ~20 run km · 🏁 5K CHECK Sat Dec 5
+
+CHECK = train through, run it honest, take a PR if it comes. Training paces off the race anchor: **P5 5:11** (PR 25:53). Gym #11 ran Sun 11/29 → it fills the Mon gym slot.
+
+| Day | Session | Notes |
+|---|---|---|
+| Mon 11/30 | **REST (full)** | Gym slot used Sun. → `logs/sessions/2026-11-30_rest.md` · **STAGED** |
+| Tue 12/1 | **Sharpener** | 2 k WU + 4 strides + **3×1 k @ P5 5:11 (CEILING — never under 5:08)**, 400 m jog, + 1 k CD · treadmill: **11.5 km/h @ 1%** · calf/quad ≥2 or shin pinpoint → easy 5 k |
+| Wed 12/2 | 🚲 Short VO2 ride | 10 WU + **3×4 min @ RPE 8–9**, 3 min easy, 10 CD · log watts per rep |
+| Thu 12/3 | **Easy 5 k + 4 strides** | HR ≤150, cadence ≥166 |
+| Fri 12/4 | REST — or Gym #12 upper (CHECK allows) | if gym: Bench HOLD 30 · LPD ↑ 32.5 · Incline HOLD 8/DB · Row ↑ 30 · HKR 3×16 · **Tib light 2×15 RPE ≤6 (5K tomorrow)** · no legs |
+| **Sat 12/5** | 🏁 **5K CHECK** | Ballerup track if dry + wind ≤6 m/s, else parkrun / flat loop / treadmill 1% · **km 1 at 5:11, never faster than 5:08** · laps 2:04–2:05 · push from 3 k · log + add to dashboard key_efforts + race_benchmarks, reset P5 |
+| Sun 12/6 | REST | — |
+
