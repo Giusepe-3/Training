@@ -2183,3 +2183,18 @@ CHECK = train through, run it honest, take a PR if it comes. Training paces off 
 | Day | Session | Notes |
 |---|---|---|
 | Sun 12/13 | **Gym #12 upper — DONE (comeback after 14-day gap)** | 10:25→11:50. Bench 30 4×8 (7/7/7/8) · LPD 30 4×10 (7/7/8/8) · **Incline 8/DB 3×10 (7/7/7) gate MET** · Row 27.5 3×12 (7/8/8) · **Tib 6.8 3×18 (7/7/7) gate MET** · HKR 3×14 (7/8/8). **20 sets · 3757 kg (= Gym #11, no loss after gap) · avg RPE 7.35** · retro 7 · no pain → **shin clean #70** · bike 0 · kcal/protein/creatine not reported. **Next session bumps:** Bench **HOLD 30** · LPD **HOLD 30** · Incline **↑ 9/DB 3×10** · Row **HOLD 27.5** · Tib **↑ 6.8 3×20** · HKR **HOLD 3×14**. → `logs/sessions/2026-12-13_gym_upper.md` |
+
+## BLOCK 4 — CYCLE 2 · Mon Dec 14 → Sun Dec 20 · re-entry week · ~16 run km
+
+19 days off running (last run 11/26). Dec 5 CHECK result unknown (asked 12/14). Same shape as Block 4 (3 run / 1 bike / 2 gym / 2 rest), with no run quality this week. The bike carries the VO2 stimulus. **Threshold returns Tue 12/22 at the 10.7 km/h ceiling.** **Jan 2 CHECK holds** (Christmas, slide ±1 wk).
+
+| Day | Session | Notes |
+|---|---|---|
+| **Mon 12/14** | 🚲 **BIKE VO2 #1 (Technogym), 4×4 min calibration** | moved from Fri (user) · 12 WU + prime + 3 spin-ups · **4×4 @ RPE 9, 3 min easy** · 10 CD · watts per rep · rep 2 fades >10% → stop after rep 3 → `logs/sessions/2026-12-14_bike.md` · **STAGED** |
+| **Tue 12/15** | **Easy 5 k (re-entry)** | HR ≤150, first 2 km ≤140, metronome 166 · quads ≥2 → 4 k · shin pinpoint → no run → `logs/sessions/2026-12-15_run.md` · **STAGED** |
+| Wed 12/16 | REST | — |
+| Thu 12/17 | **Easy 5 k + 4 strides** | strides 20 s, quick feet, cadence 170+, not a sprint |
+| Fri 12/18 | **Gym #13 upper** | Bench HOLD 30 · LPD HOLD 30 · **Incline ↑ 9/DB 3×10** · Row HOLD 27.5 · **Tib 6.8 3×20** · HKR HOLD 3×14 · no legs |
+| Sat 12/19 | REST | — |
+| Sun 12/20 | **Long easy 6 k** | HR ≤150 the whole run. No pickups, no fast finish. |
+
