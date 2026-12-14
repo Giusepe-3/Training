@@ -2190,7 +2190,7 @@ CHECK = train through, run it honest, take a PR if it comes. Training paces off 
 
 | Day | Session | Notes |
 |---|---|---|
-| **Mon 12/14** | 🚲 **BIKE VO2 #1 (Technogym), 4×4 min calibration** | moved from Fri (user) · 12 WU + prime + 3 spin-ups · **4×4 @ RPE 9, 3 min easy** · 10 CD · watts per rep · rep 2 fades >10% → stop after rep 3 → `logs/sessions/2026-12-14_bike.md` · **STAGED** |
+| **Mon 12/14** | 🚲 **BIKE VO2 #1 (Technogym), 4×4 min calibration** | moved from Fri (user) · 12 WU + prime + 3 spin-ups · **4×4 @ RPE 9, 3 min easy** · 10 CD · watts per rep · → `logs/sessions/2026-12-14_bike.md` · **✅ DONE as Technogym "Progression threshold" (user swap): 28:15 · 12.2 km · avg 127 W / max 234 · 77 rpm · HR 131/166, 4 ramps peaking 162/165/160/164 = threshold, no fade. RPE 6 · shin clean #71 · quads/HF 1.5. 4×4 VO2 calibration still owed** |
 | **Tue 12/15** | **Easy 5 k (re-entry)** | HR ≤150, first 2 km ≤140, metronome 166 · quads ≥2 → 4 k · shin pinpoint → no run → `logs/sessions/2026-12-15_run.md` · **STAGED** |
 | Wed 12/16 | REST | — |
 | Thu 12/17 | **Easy 5 k + 4 strides** | strides 20 s, quick feet, cadence 170+, not a sprint |
