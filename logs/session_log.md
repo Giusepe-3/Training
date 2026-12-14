@@ -2176,3 +2176,10 @@ CHECK = train through, run it honest, take a PR if it comes. Training paces off 
 | **Sat 12/5** | 🏁 **5K CHECK** | Ballerup track if dry + wind ≤6 m/s, else parkrun / flat loop / treadmill 1% · **km 1 at 5:11, never faster than 5:08** · laps 2:04–2:05 · push from 3 k · log + add to dashboard key_efforts + race_benchmarks, reset P5 |
 | Sun 12/6 | REST | — |
 
+**Nov 27 – Dec 12: DARK.** Strava empty since 11/26. Bike VO2 #1, the test week, the **Dec 5 5K CHECK** and the bike are all unreported. No make-up.
+
+## BLOCK 4 — CYCLE 2 · Mon Dec 7 → Sun Dec 13
+
+| Day | Session | Notes |
+|---|---|---|
+| Sun 12/13 | **Gym #12 upper — DONE (comeback after 14-day gap)** | 10:25→11:50. Bench 30 4×8 (7/7/7/8) · LPD 30 4×10 (7/7/8/8) · **Incline 8/DB 3×10 (7/7/7) gate MET** · Row 27.5 3×12 (7/8/8) · **Tib 6.8 3×18 (7/7/7) gate MET** · HKR 3×14 (7/8/8). **20 sets · 3757 kg (= Gym #11, no loss after gap) · avg RPE 7.35** · retro 7 · no pain → **shin clean #70** · bike 0 · kcal/protein/creatine not reported. **Next session bumps:** Bench **HOLD 30** · LPD **HOLD 30** · Incline **↑ 9/DB 3×10** · Row **HOLD 27.5** · Tib **↑ 6.8 3×20** · HKR **HOLD 3×14**. → `logs/sessions/2026-12-13_gym_upper.md` |
