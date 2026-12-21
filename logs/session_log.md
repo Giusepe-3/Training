@@ -2204,5 +2204,5 @@ CHECK = train through, run it honest, take a PR if it comes. Training paces off 
 |---|---|---|
 | **Mon 12/21** | 🚲 **Bike, hard hill ride — DONE** | 12:19 · machine 24:06 (watch 31:27) · **avg 164 W / max 267** · incline avg 9.1% · **55 rpm avg** · HR 160/189 · **~12 min at HR ≥172 = VO2 stimulus reached** · continuous, no watts per rep → 4×4 calibration still owed · **RPE 9 · shin clean #75** · quads not reported · counts as this week's one ride → `logs/sessions/2026-12-21_bike.md` |
 | **Tue 12/22** | **🔁 Gym #15 upper (user, replaces easy 5 k)** | Bench **↓ 30 4×9** · LPD 30 4×10 · Incline 9/DB 3×10 · Row 27.5 3×12 · Tib **↑ 6.8 3×22** · HKR 3×14 · no legs → `logs/sessions/2026-12-22_gym_upper.md` · **STAGED** |
-| **Wed 12/23** | **🔁 Easy 5 k (from Tue; threshold NOT run)** | Threshold gate not met: it needs two easy runs at HR ≤150, and the last run on Strava is 12/16. Belt 7.0 flat, step down at HR 148, metronome 166 audible · quads ≥2 → 4 k · shin pinpoint → no run |
+| **Wed 12/23** | **🔁 Easy 5 k (from Tue; threshold NOT run)** | Threshold gate not met: it needs two easy runs at HR ≤150, and the last run on Strava is 12/16. Belt 7.0 flat, step down at HR 148, metronome 166 audible · quads ≥2 → 4 k · shin pinpoint → no run → `logs/sessions/2026-12-23_run.md` · **STAGED** |
 
