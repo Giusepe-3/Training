@@ -2202,6 +2202,6 @@ CHECK = train through, run it honest, take a PR if it comes. Training paces off 
 
 | Day | Session | Notes |
 |---|---|---|
-| Mon 12/21 | 🚲 Ride (Strava, 12:19) | 31:27 · HR 160 avg / 189 max · about 12 min mostly ≥176 from 19:30 on = hard · no watts, cadence or distance on Strava · RPE, shin and type unreported |
+| **Mon 12/21** | 🚲 **Bike, hard hill ride — DONE** | 12:19 · machine 24:06 (watch 31:27) · **avg 164 W / max 267** · incline avg 9.1% · **55 rpm avg** · HR 160/189 · **~12 min at HR ≥172 = VO2 stimulus reached** · continuous, no watts per rep → 4×4 calibration still owed · RPE, shin, quads not reported · counts as this week's one ride → `logs/sessions/2026-12-21_bike.md` |
 | **Tue 12/22** | **🔁 Easy 5 k (threshold NOT run)** | Gate from 12/18 not met: threshold needed Fri + Sun easy runs at HR ≤150, and neither is on Strava (last run 12/16). Also the day after a hard ride. Belt 7.0 flat, step down at HR 148, metronome 166 audible · quads ≥2 → 4 k · shin pinpoint → no run |
 
