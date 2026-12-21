@@ -2194,7 +2194,14 @@ CHECK = train through, run it honest, take a PR if it comes. Training paces off 
 | **Tue 12/15** | **🔁 Gym #13 upper — DONE (moved from Fri, user)** | 07:30→09:00. **Bench 30 4×8 (7/7/7/7) gate MET** · LPD 30 4×10 (6/7.5/7/8) · Incline 9/DB 3×10 (7/8/9) · Row 27.5 3×12 (7/7/8) · Tib 6.8 3×20 (6/6/8) · HKR 3×14 (7/7/9). **20 sets · 3828 kg (Block 4 best) · avg RPE 7.28** · retro 8 · no pain → **shin clean #72** · creatine Y · kcal not tracked. **Next session bumps:** Bench **↑ 32.5** · LPD **HOLD 30** · Incline **HOLD 9/DB** · Row **HOLD 27.5** · Tib **HOLD 6.8 3×20** · HKR **HOLD 3×14**. → `logs/sessions/2026-12-15_gym_upper.md` |
 | **Wed 12/16** | **🔁 Easy 5 k (re-entry, from Tue)** | HR ≤150, first 2 km ≤140, metronome 166 · quads ≥2 → 4 k · shin pinpoint → no run → `logs/sessions/2026-12-16_run.md` · **✅ DONE AM 08:16, treadmill 1%: 5.03 km / 39:59 (7:57/km) · HR 148/163 · km 2 avg 153 / max 163 (gate ≤140 BROKEN), WU max 155 · cadence 155 (lowest easy run logged) · RPE 4 · shin clean #73 · calf/quad 1. Bone fine; HR ~10 bpm high after 19 days off = detraining. Next run: belt 7.0 flat, step down at HR 148, metronome audible** |
 | Thu 12/17 | 🔁 REST (or 🚲 4×4 VO2 owed, zero impact) | no back-to-back runs on re-entry bone · Strava empty → REST (4×4 still owed) |
-| **Fri 12/18** | **🔁 Gym #14 upper (user, replaces easy 5 k + strides)** | Bench **↑ 32.5** 4×8 · LPD 30 4×10 · Incline 9/DB 3×10 · Row 27.5 3×12 · Tib 6.8 3×20 · HKR 3×14 · no legs · Fri run dropped, Sun 6 k stays → `logs/sessions/2026-12-18_gym_upper.md` · **STAGED** |
+| **Fri 12/18** | **🔁 Gym #14 upper — DONE (user, replaced easy 5 k + strides)** | 13:15→14:20. **Bench 32.5 4×8 (9/9/9/9)** · LPD 30 4×10 (8/8/9/8) · Incline 9/DB 3×10 (8/8/8) · Row 27.5 3×12 (8/8/7.5) · **Tib 6.8 3×20 (5/5/5) gate MET** · HKR 3×14 (8/7/6). **20 sets · 3908 kg (Block 4 best) · avg RPE 7.63** · retro 8 · no pain → **shin clean #74** · bike 0 · kcal not tracked. **Next session bumps:** Bench **↓ 30 4×9** · LPD **HOLD 30** · Incline **HOLD 9/DB 3×10** · Row **HOLD 27.5** · Tib **↑ 6.8 3×22** · HKR **HOLD 3×14**. → `logs/sessions/2026-12-18_gym_upper.md` |
 | Sat 12/19 | REST | — |
-| Sun 12/20 | **Long easy 6 k** | HR ≤150 the whole run. No pickups, no fast finish. |
+| Sun 12/20 | **Long easy 6 k** | HR ≤150 the whole run. No pickups, no fast finish. · **nothing on Strava → unreported** |
+
+## BLOCK 4 — CYCLE 2 · Mon Dec 21 → Sun Dec 27
+
+| Day | Session | Notes |
+|---|---|---|
+| Mon 12/21 | 🚲 Ride (Strava, 12:19) | 31:27 · HR 160 avg / 189 max · about 12 min mostly ≥176 from 19:30 on = hard · no watts, cadence or distance on Strava · RPE, shin and type unreported |
+| **Tue 12/22** | **🔁 Easy 5 k (threshold NOT run)** | Gate from 12/18 not met: threshold needed Fri + Sun easy runs at HR ≤150, and neither is on Strava (last run 12/16). Also the day after a hard ride. Belt 7.0 flat, step down at HR 148, metronome 166 audible · quads ≥2 → 4 k · shin pinpoint → no run |
 
