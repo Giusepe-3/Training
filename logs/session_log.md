@@ -2207,3 +2207,4 @@ CHECK = train through, run it honest, take a PR if it comes. Training paces off 
 | **Wed 12/23** | **🔁 Easy 5 k (from Tue; threshold NOT run)** | Threshold gate not met: it needs two easy runs at HR ≤150, and the last run on Strava is 12/16. Belt 7.0 flat, step down at HR 148, metronome 166 audible · quads ≥2 → 4 k · shin pinpoint → no run → `logs/sessions/2026-12-23_run.md` · **STAGED** |
 
 - **2026-12-21: DASHBOARD REBUILT** ("Training progress", same link). Gym added next to cardio (volume + RPE per session, estimated 1RM for 6 lifts), training calendar, one table of every session. Cadence fixed (was showing ~309 spm). Synced through Mon 12/21.
+- **2026-12-22: DASHBOARD REDESIGNED** (full screen, minimalist) with projected times. **5K Jan 2: 26:15 at three runs a week, 27:22 with none** (±40 s) · Jan 30: 25:35 · Feb 27: 25:22.
