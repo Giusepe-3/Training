@@ -2203,9 +2203,9 @@ CHECK = train through, run it honest, take a PR if it comes. Training paces off 
 | Day | Session | Notes |
 |---|---|---|
 | **Mon 12/21** | 🚲 **Bike, hard hill ride — DONE** | 12:19 · machine 24:06 (watch 31:27) · **avg 164 W / max 267** · incline avg 9.1% · **55 rpm avg** · HR 160/189 · **~12 min at HR ≥172 = VO2 stimulus reached** · continuous, no watts per rep → 4×4 calibration still owed · **RPE 9 · shin clean #75** · quads not reported · counts as this week's one ride → `logs/sessions/2026-12-21_bike.md` |
-| **Tue 12/22** | **🔁 Gym #15 upper (user, replaces easy 5 k)** | Bench **↓ 30 4×9** · LPD 30 4×10 · Incline 9/DB 3×10 · Row 27.5 3×12 · Tib **↑ 6.8 3×22** · HKR 3×14 · no legs → `logs/sessions/2026-12-22_gym_upper.md` · **STAGED** |
-| **Wed 12/23** | **Easy 5 k — ✅ DONE** | 09:40 · treadmill · 5.00 km / 39:15 (7:51/km) · **HR 134 / max 149 = gate MET** · first 2 km avg 128 (km 2 touched 144) · **cadence 160** (under 166) · RPE 4 · **shin clean #76** · **−14 bpm vs 12/16 at 6 s/km faster** · threshold gate 1 of 2 → `logs/sessions/2026-12-23_run.md` |
-| **Thu 12/24** | **REST (full) — STAGED** | Only exception: Gym #15 goes here if Tue was missed → `logs/sessions/2026-12-24_rest.md` |
+| **Tue 12/22** | **✅ Gym #15 upper — DONE (user, replaced easy 5 k)** | 10:10→11:20. Bench 30 4×9 (7/7.5/8/8) · LPD 30 4×10 (6/7/7.5/8) · **Incline 9/DB 3×10 (7/7/7) gate MET** · **Row 27.5 3×12 (7/7/7) gate MET** · **Tib 6.8 3×22 (6/6/6) gate MET** · **HKR 3×14 (7/7/7) gate MET**. **20 sets · 3989 kg (Block 4 best) · avg RPE 7.00** · retro 7 · no pain → **shin clean #76** · bike 0 · creatine Y · kcal not tracked. **Next session bumps:** Bench **HOLD 30 4×9** · LPD **HOLD 30 4×10** · Incline **↑ 9/DB 3×12** · Row **↑ 30 3×12** · Tib **↑ 6.8 3×24** · HKR **↑ 3×16**. → `logs/sessions/2026-12-22_gym_upper.md` |
+| **Wed 12/23** | **Easy 5 k — ✅ DONE** | 09:40 · treadmill · 5.00 km / 39:15 (7:51/km) · **HR 134 / max 149 = gate MET** · first 2 km avg 128 (km 2 touched 144) · **cadence 160** (under 166) · RPE 4 · **shin clean #77** · **−14 bpm vs 12/16 at 6 s/km faster** · threshold gate 1 of 2 → `logs/sessions/2026-12-23_run.md` |
+| **Thu 12/24** | **REST (full) — STAGED** | Gym #15 done Tue, so nothing owed → `logs/sessions/2026-12-24_rest.md` |
 | **Fri 12/25** | Easy 5 k — **STAGED** (proposed) | HR ≤150, one job: cadence 166. Slide to Sat if Christmas gets in the way, never both days → `logs/sessions/2026-12-25_run.md` |
 | **Sun 12/27** | Easy 6 k | HR ≤150 the whole run = gate 2 of 2 → quality returns Tue 12/29 |
 
