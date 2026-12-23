@@ -2208,3 +2208,4 @@ CHECK = train through, run it honest, take a PR if it comes. Training paces off 
 
 - **2026-12-21: DASHBOARD REBUILT** ("Training progress", same link). Gym added next to cardio (volume + RPE per session, estimated 1RM for 6 lifts), training calendar, one table of every session. Cadence fixed (was showing ~309 spm). Synced through Mon 12/21.
 - **2026-12-22: DASHBOARD REDESIGNED** (full screen, minimalist) with projected times. **5K Jan 2: 26:15 at three runs a week, 27:22 with none** (±40 s) · Jan 30: 25:35 · Feb 27: 25:22.
+- **2026-12-23: DASHBOARD REBUILT as you vs the 0.01%** (brutalist, user). 5K 25:38 vs 15:00 · shape today 26:39 = 56% of standard · Bench 29% · LPD 31% · Row 29% · 3 weeks held (record 12; 6 of 34 empty). Strava shows today's run: 5.00 km / 39:15, cadence 160 (HR, RPE, shin not reported yet).
