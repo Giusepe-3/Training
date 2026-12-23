@@ -2204,8 +2204,11 @@ CHECK = train through, run it honest, take a PR if it comes. Training paces off 
 |---|---|---|
 | **Mon 12/21** | 🚲 **Bike, hard hill ride — DONE** | 12:19 · machine 24:06 (watch 31:27) · **avg 164 W / max 267** · incline avg 9.1% · **55 rpm avg** · HR 160/189 · **~12 min at HR ≥172 = VO2 stimulus reached** · continuous, no watts per rep → 4×4 calibration still owed · **RPE 9 · shin clean #75** · quads not reported · counts as this week's one ride → `logs/sessions/2026-12-21_bike.md` |
 | **Tue 12/22** | **🔁 Gym #15 upper (user, replaces easy 5 k)** | Bench **↓ 30 4×9** · LPD 30 4×10 · Incline 9/DB 3×10 · Row 27.5 3×12 · Tib **↑ 6.8 3×22** · HKR 3×14 · no legs → `logs/sessions/2026-12-22_gym_upper.md` · **STAGED** |
-| **Wed 12/23** | **🔁 Easy 5 k (from Tue; threshold NOT run)** | Threshold gate not met: it needs two easy runs at HR ≤150, and the last run on Strava is 12/16. Belt 7.0 flat, step down at HR 148, metronome 166 audible · quads ≥2 → 4 k · shin pinpoint → no run → `logs/sessions/2026-12-23_run.md` · **STAGED** |
+| **Wed 12/23** | **Easy 5 k — ✅ DONE** | 09:40 · treadmill · 5.00 km / 39:15 (7:51/km) · **HR 134 / max 149 = gate MET** · first 2 km avg 128 (km 2 touched 144) · **cadence 160** (under 166) · RPE 4 · **shin clean #76** · **−14 bpm vs 12/16 at 6 s/km faster** · threshold gate 1 of 2 → `logs/sessions/2026-12-23_run.md` |
+| Thu 12/24 | REST | |
+| **Fri 12/25** | Easy 5 k (proposed) | HR ≤150, cadence 166. Slide to Sat if Christmas gets in the way, never both days |
+| **Sun 12/27** | Easy 6 k | HR ≤150 the whole run = gate 2 of 2 → quality returns Tue 12/29 |
 
 - **2026-12-21: DASHBOARD REBUILT** ("Training progress", same link). Gym added next to cardio (volume + RPE per session, estimated 1RM for 6 lifts), training calendar, one table of every session. Cadence fixed (was showing ~309 spm). Synced through Mon 12/21.
 - **2026-12-22: DASHBOARD REDESIGNED** (full screen, minimalist) with projected times. **5K Jan 2: 26:15 at three runs a week, 27:22 with none** (±40 s) · Jan 30: 25:35 · Feb 27: 25:22.
-- **2026-12-23: DASHBOARD REBUILT as you vs the 0.01%** (brutalist, user). 5K 25:38 vs 15:00 · shape today 26:39 = 56% of standard · Bench 29% · LPD 31% · Row 29% · 3 weeks held (record 12; 6 of 34 empty). Strava shows today's run: 5.00 km / 39:15, cadence 160 (HR, RPE, shin not reported yet).
+- **2026-12-23: DASHBOARD REBUILT as you vs the 0.01%** (brutalist, user). 5K 25:38 vs 15:00 · shape today 26:39 = 56% of standard · Bench 29% · LPD 31% · Row 29% · 3 weeks held (record 12; 6 of 34 empty). Strava shows today's run: 5.00 km / 39:15, cadence 160 (full log in the table above).
