@@ -2138,7 +2138,7 @@ Sun 11/15 was a hard 7.7 k at RPE 10 (shin clean #65) → **no run quality this 
 
 | Day | Session | Notes |
 |---|---|---|
-| Mon 11/16 | **Gym #10 upper AM** | only if upper DOMS ≤1, else REST → `logs/sessions/2026-11-16_gym_upper.md` |
+| Mon 11/16 | **✅ Gym upper — DONE** (merged late 12/23) | 08:25→10:00 · Bench 30 4×8 (7/8/7/8) · LPD 30 4×10 (7/7/8/8) · Incline 8/DB 3×10 (8/9/8) · Row 25 3×12 (7/7/7) gate MET · Tib 6.8 3×16 (8/8/8) · HKR 3×14 (8/8/8) · **20 sets · 3626 kg · avg RPE 7.70** · shin clean → `logs/sessions/2026-11-16_gym_upper.md` |
 | Tue 11/17 | **Easy 5 k** | HR ≤150, first 2 km ≤140, metronome 166 · shin pinpoint → no run + flag · calf/quad ≥2 → REST |
 | Wed 11/18 | REST | — |
 | Thu 11/19 | **Easy 6 k + 6×20 s strides** | strides: quick feet, cadence 170+, not a sprint |
@@ -2146,7 +2146,7 @@ Sun 11/15 was a hard 7.7 k at RPE 10 (shin clean #65) → **no run quality this 
 | Sat 11/21 | REST | bike-free, run-free |
 | Sun 11/22 | **Long easy 8 k** | HR ≤150 the WHOLE run. No pickups, no finish. |
 
-**Nov 16–22 as run: DARK.** Nothing on Strava. Gym #10, bike VO2 #1, the easy runs and the Sun 8 k are all unreported (asked once, 11/24). No make-up.
+**Nov 16–22 as run: 1 gym (Mon 11/16, found on an unmerged branch 12/23), no running.** Nothing on Strava. Bike VO2 #1, the easy runs and the Sun 8 k are all unreported (asked once, 11/24). No make-up.
 
 ## BLOCK 4 — CYCLE 1 · WEEK 3 — Mon Nov 23 → Sun Nov 29 · first run threshold
 
@@ -2211,4 +2211,4 @@ CHECK = train through, run it honest, take a PR if it comes. Training paces off 
 
 - **2026-12-21: DASHBOARD REBUILT** ("Training progress", same link). Gym added next to cardio (volume + RPE per session, estimated 1RM for 6 lifts), training calendar, one table of every session. Cadence fixed (was showing ~309 spm). Synced through Mon 12/21.
 - **2026-12-22: DASHBOARD REDESIGNED** (full screen, minimalist) with projected times. **5K Jan 2: 26:15 at three runs a week, 27:22 with none** (±40 s) · Jan 30: 25:35 · Feb 27: 25:22.
-- **2026-12-23: DASHBOARD REBUILT as you vs the 0.01%** (brutalist, user). 5K 25:38 vs 15:00 · shape today 26:39 = 56% of standard · Bench 29% · LPD 31% · Row 29% · 3 weeks held (record 12; 6 of 34 empty). Strava shows today's run: 5.00 km / 39:15, cadence 160 (full log in the table above).
+- **2026-12-23: DASHBOARD REBUILT as you vs the 0.01%** (brutalist, user). 5K 25:38 vs 15:00 · shape today 26:39 = 56% of standard · Bench 27% (after Gym #15) · LPD 31% · Row 29% · 3 weeks held (record 13; 5 of 34 empty, corrected for the 11/16 gym). Strava shows today's run: 5.00 km / 39:15, cadence 160 (full log in the table above).
