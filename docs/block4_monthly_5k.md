@@ -23,10 +23,11 @@ Run km = Tue quality (incl. WU/CD) + Thu easy + Sun long. **Bike column DORMANT 
 |---|---|---|---|---|---|---|---|
 | Recovery | Nov 2–8 | ~18, all easy | 5 | 8 | 45–60 min | — | — |
 | 1 | Nov 9 – Dec 6 | ~25 / 28 / 28 | 6 / 7 / 8 | 10 / 11 / 12 | 60 / 60 / 75 min | **Sat Dec 5** | CHECK |
-| 2 | Dec 7 – Jan 3 | ~30 / 31 / 30 | 7 / 8 / 9 | 12 / 13 / 14 | 75 / 75 / 90 min | **Sat Jan 2** | CHECK |
-| 3 | Jan 4 – Jan 31 | ~31 / 34 / 34 | 8 / 9 / 10 | 13 / 14 / 15 | 90 min | **Sat Jan 30** | ⭐ ATTEMPT |
-| 4 | Feb 1 – Feb 28 | ~35 / 36 / 33 | 9 / 10 / 10 | 14 / 15 / 15 | 90 min | **Sat Feb 27** | CHECK |
+| 2 | Dec 7 – Jan 10 (slid 1 wk) | ~30 / 31 / 30 | 7 / 8 / 9 | 12 / 13 / 14 | 75 / 75 / 90 min | **Fri Jan 8** | CHECK |
+| 3 | Jan 11 – Feb 7 | ~31 / 34 / 34 | 8 / 9 / 10 | 13 / 14 / 15 | 90 min | **Sat Feb 6** | ⭐ ATTEMPT |
+| 4 | Feb 8 – Mar 7 | ~35 / 36 / 33 | 9 / 10 / 10 | 14 / 15 / 15 | 90 min | **Sat Mar 6** | CHECK |
 
+- **🔁 2026-12-27 (user): cycle 2 slides one week and its CHECK is Fri Jan 8**, so cycles 3 and 4 slide with it. Reason: no run quality since 11/24 and four easy runs in a month. Friday test week: Mon gym rehab · Tue sharpener · Wed 3×4 min ride · Thu REST · Fri 5K · Sat REST · Sun easy.
 - **Recovery week Nov 2–8:** Mon gym **upper only** (legs 2 days post-race) · Tue easy 5 k · Wed REST · Thu easy 5 k (no strides) · Fri gym upper AM + bike 45–60 min PM · Sat REST · Sun long 8 k.
 - Test week (week 4) is the down week: **~20 km run** (Tue sharpener, Thu 5 k, Sat 5K with WU/CD) + Sun spin.
 - **~36 km/wk is the running ceiling for this block** (3 runs; the old 40 assumed 4). Thu easy never longer than the long run. Hold it in cycle 4 and reassess before going higher.

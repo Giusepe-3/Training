@@ -2208,7 +2208,7 @@ CHECK = train through, run it honest, take a PR if it comes. Training paces off 
 | **Thu 12/24** | **⚠️ Gym #16 upper — STOPPED (right shoulder tweak)** | Cause: bench press, pain 1/10. 2 of 20 sets done (1 bench, 1 LPD; reps/RPE not reported). Rest of the day off. **Next gym: shoulder rehab, Mon 12/28** (no pressing until at least 1/9) → `logs/sessions/2026-12-24_gym_upper.md` |
 | **Fri 12/25** | **REST** (user, no time) | Strava empty, no check reported. Run moved to Sat → `logs/sessions/2026-12-25_rest.md` |
 | **Sat 12/26** | **✅ Easy 5 k + home rehab — DONE** | 14:04 · treadmill · 5.01 km / 39:49 (7:57/km) · **HR 143 / max 157** (km 2 avg 147, km 4 avg 151 → HR rules broken) · **RPE 7, woke tired** (+9 bpm vs 12/23) · **cadence 164** (160 → 164, km 4 at 168) · **shin clean #78** · calf/quad 1 · 16.2 k steps · creatine Y · kcal not counted. Rehab: Lock 3 0 kg 15/15/15 @ 5 · external rotation 1 kg 15/10 @ 7/8 (too heavy). **Next rehab:** Lock 3 **HOLD 0 kg** · external rotation **1 kg 2×10, RPE ≤6**. Threshold gate stays 1 of 2 → `logs/sessions/2026-12-26_run.md` |
-| **Sun 12/27** | **Long easy 6 k — STAGED, belt 7.0 flat** | afternoon, only if slept ≥6 h and not tired, shin clean, calves/quads ≤1 · else REST · HR ≤150 the whole run = gate 2 of 2 → quality returns Tue 12/29 · PM: extraction audit + weekly review → `logs/sessions/2026-12-27_run.md` |
+| **Sun 12/27** | **✅ Long easy 6 k — DONE** | 12:23 · treadmill, belt 7.0 · 6.01 km / 50:22 (8:23/km) · **HR 142 / max 153 = gate 2 MISSED by 3 bpm** (about 1 min above 150; km 2 avg 141) · **RPE 6** · cadence 157 (164 on Sat) · **shin clean #79** · **calf/quad 2/2** · right shoulder 1.5/10 (1 on 12/24) · 32.5 k steps · creatine Y → `logs/sessions/2026-12-27_run.md` |
 
 - **2026-12-21: DASHBOARD REBUILT** ("Training progress", same link). Gym added next to cardio (volume + RPE per session, estimated 1RM for 6 lifts), training calendar, one table of every session. Cadence fixed (was showing ~309 spm). Synced through Mon 12/21.
 - **2026-12-22: DASHBOARD REDESIGNED** (full screen, minimalist) with projected times. **5K Jan 2: 26:15 at three runs a week, 27:22 with none** (±40 s) · Jan 30: 25:35 · Feb 27: 25:22.
@@ -2218,3 +2218,59 @@ CHECK = train through, run it honest, take a PR if it comes. Training paces off 
 - **2026-12-26: GYM CHANGE (user, right shoulder).** No benching or incline until at least Sat 2027-01-09. Bench slot = Lock 3 + seated external rotation · Incline slot = slow banded bench, no weight · dead hang 3×20 s ends every gym session. After the pause, Flat DB Press replaces barbell bench for good. **Mon 12/28 Gym #17 STAGED** → `logs/sessions/2026-12-28_gym_upper.md`
 - **2026-12-26: REHAB PLAN TIGHTENED (user OK).** Lock 3 + external rotation 3–4 days a week, home on non-gym days, first one today · Gym #17: Dead Bug replaces hanging knee raise, dead hang with feet down · incline push-up 2×10 from Mon 1/4 at pain 0.
 - **2026-12-26: BENCH GOAL CONVERSION (user).** Flat DB Press counts as barbell bench: one dumbbell × 2 ÷ 0.83 (dumbbell 1RM is 17% under barbell, Saeterbakken 2011). Example: 7 kg per hand × 10 = 16.9 kg on the bar = 22.5 kg estimated max. Dashboard converts it; the log keeps load per dumbbell.
+
+### 📊 WEEK REVIEW — Dec 21–27
+
+**⚡ Extraction audit (first):**
+
+| # | Question | Fired? | Action |
+|---|---|---|---|
+| 1 | Easy runs easier than modeled? | ❌ Wed yes (134 @ 7:51), Sat and Sun no (RPE 7 and 6, HR +8–9) | hold |
+| 2 | Lifts under RPE at held loads? | ➖ 4 of 6 gates met in Gym #15, then the shoulder | bumps on hold |
+| 3 | Checkpoint read for upside? | ➖ none this week | — |
+| 4 | Ceiling probed? | ✅ Mon ride: HR 189, ~12 min ≥172 | no more intensity needed |
+| 5 | Goal still fits? | ✅ 1 of 4 fired | no change |
+
+**Verdict: engine on plan, legs tired.** Unused gear = a second and third normal week in a row, not intensity.
+
+| Item | Target | Actual | |
+|---|---|---|---|
+| Runs | 3 · 16 km | **3 · 16.0 km = first Block 4 week with all three, and its highest run km** | ✅ |
+| Runs inside the HR rules | 3/3 | 1/3 (Wed) | ❌ |
+| Bike | 1 | 1 · 24 min hard, 164 W avg · 4×4 watts still owed | ✅ |
+| Gym | 2 | 1 full (3989 kg, avg RPE 7.00) + 1 stopped (shoulder) | ⚠️ |
+| Shin | clean | clean #75–79 | ✅ |
+| Right shoulder | 0 | 1/10 Thu → 1.5/10 Sun | ⚠️ |
+| BW / sleep / RHR | daily | none reported → no trend call | ➖ |
+
+- **e1RM (Epley), Gym #15:** Bench 39.0 · LPD 40.0 · Row 38.5 · Incline 12.0/DB. Flat vs 12/18 except bench (41.2 at RPE 9).
+- **Run km:** 5 → 16 in one week. Hold ~15–17 next week, no increase.
+- **HR step-down rule skipped twice** (Sat, Sun). It is the one thing between now and run quality.
+
+**Decisions:** Tue 12/29 = easy 5 k, no quality · Gym #17 stays rehab only · **5K CHECK moved from Sat 1/2 to Fri 1/8 (user).** Reason: no run quality since 11/24, four easy runs in a month, legs at 2. A 5K on 1/2 would read slow and cost a week. The whole cycle slides, so the ATTEMPT is Sat 2/6 and the last CHECK Sat 3/6.
+
+## BLOCK 4 — CYCLE 2 · Mon Dec 28 → Sun Jan 3 · ~16–17 run km
+
+| Day | Session | Notes |
+|---|---|---|
+| **Mon 12/28** | **Gym #17 shoulder rehab — STAGED** | `logs/sessions/2026-12-28_gym_upper.md` |
+| **Tue 12/29** | **Easy 5 k, HR gate 2 again — STAGED** | belt 7.0, step down at HR 148 · quads/calves ≥2 → REST → `logs/sessions/2026-12-29_run.md` |
+| Wed 12/30 | REST + home rehab | — |
+| Thu 12/31 | Easy 5 k + 4 strides | HR ≤150, cadence 166 |
+| Fri 1/1 | 🚲 4×4 VO2 calibration (owed) AM + Gym #18 rehab PM | watts per rep |
+| Sat 1/2 | REST | — |
+| Sun 1/3 | Long easy 6–7 k | HR ≤150 the whole run |
+
+## BLOCK 4 — CYCLE 2 · TEST WEEK — Mon Jan 4 → Sun Jan 10 · 🏁 5K CHECK Fri Jan 8
+
+CHECK = train through, run it honest. Anchor stays P5 5:11 (PR 25:53).
+
+| Day | Session | Notes |
+|---|---|---|
+| Mon 1/4 | Gym #19 rehab upper, light | incline push-up 2×10 only at pain 0 · no legs |
+| Tue 1/5 | **Sharpener 3×1 k @ P5 5:11 (CEILING, never under 5:08)** | 2 k WU + 4 strides, 400 m jog, 1 k CD · HR gate not met by then → easy 5 k |
+| Wed 1/6 | 🚲 3×4 min @ RPE 8 | 3 min easy · quads ≥2 → skip it |
+| Thu 1/7 | REST | day before the 5K |
+| **Fri 1/8** | 🏁 **5K CHECK** | Ballerup track if dry and wind ≤6 m/s, else flat loop or treadmill 1% · km 1 at 5:11, never under 5:08 · push from 3 k · shin pinpoint or illness → no 5K |
+| Sat 1/9 | REST | earliest date for Flat DB Press, only at pain 0 → first try at the next gym |
+| Sun 1/10 | Easy 5 k | shin clean and calves/quads ≤1, else REST |
