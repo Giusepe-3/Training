@@ -2253,8 +2253,8 @@ CHECK = train through, run it honest, take a PR if it comes. Training paces off 
 
 | Day | Session | Notes |
 |---|---|---|
-| **Mon 12/28** | **Gym #17 shoulder rehab — STAGED** | `logs/sessions/2026-12-28_gym_upper.md` |
-| **Tue 12/29** | **Easy 5 k, HR gate 2 again — STAGED** | belt 7.0, step down at HR 148 · quads/calves ≥2 → REST → `logs/sessions/2026-12-29_run.md` |
+| **Mon 12/28** | **✅ Gym #17 shoulder rehab — DONE** | 9:55→11:30. LPD 25 4×10 (6/6/6/7) **gate MET** · Row 25 3×12 (6/7/7) **gate MET** · Tib 6.8 3×24 (8/7/6) · Dead Bug 3×10/side (8/8/8). **13 sets · 2390 kg · avg RPE 6.92** · retro 6.5. Rehab: Lock 3 15/15/15 @ 6 · external rotation 1 kg 10/10 @ 6/6 · slow banded bench 6/6/6 @ 6/7/7 · dead hang 3×20 s feet down @ 5/5/6.5. **Right shoulder 0.5/10** (1.5 on Sun) · **shin clean #80** · bike 0 · creatine Y. **Next session bumps (Gym #18 Fri 1/1):** all rehab, dead hang, LPD 25, Tib 3×24 and Dead Bug **HOLD** · Row **↑ 27.5 3×12 only at shoulder 0/10 on arrival**. → `logs/sessions/2026-12-28_gym_upper.md` |
+| **Tue 12/29** | **Easy 5 k, HR gate 2 again — STAGED** | belt 7.0, step down at HR 148 · quads/calves ≥2 → REST · no shoulder rehab today → `logs/sessions/2026-12-29_run.md` |
 | Wed 12/30 | REST + home rehab | — |
 | Thu 12/31 | Easy 5 k + 4 strides | HR ≤150, cadence 166 |
 | Fri 1/1 | 🚲 4×4 VO2 calibration (owed) AM + Gym #18 rehab PM | watts per rep |
