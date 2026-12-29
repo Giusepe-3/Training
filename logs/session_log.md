@@ -2218,6 +2218,7 @@ CHECK = train through, run it honest, take a PR if it comes. Training paces off 
 - **2026-12-26: GYM CHANGE (user, right shoulder).** No benching or incline until at least Sat 2027-01-09. Bench slot = Lock 3 + seated external rotation · Incline slot = slow banded bench, no weight · dead hang 3×20 s ends every gym session. After the pause, Flat DB Press replaces barbell bench for good. **Mon 12/28 Gym #17 STAGED** → `logs/sessions/2026-12-28_gym_upper.md`
 - **2026-12-26: REHAB PLAN TIGHTENED (user OK).** Lock 3 + external rotation 3–4 days a week, home on non-gym days, first one today · Gym #17: Dead Bug replaces hanging knee raise, dead hang with feet down · incline push-up 2×10 from Mon 1/4 at pain 0.
 - **2026-12-26: BENCH GOAL CONVERSION (user).** Flat DB Press counts as barbell bench: one dumbbell × 2 ÷ 0.83 (dumbbell 1RM is 17% under barbell, Saeterbakken 2011). Example: 7 kg per hand × 10 = 16.9 kg on the bar = 22.5 kg estimated max. Dashboard converts it; the log keeps load per dumbbell.
+- **2026-12-29: DASHBOARD, "Engine" number added (user).** One estimated VO₂ max from pace or watts against heart rate, runs and indoor rides, with its line since May. **Now 35.2 · best 40.1 (7/22, no 5K near it to check) · 37.0 on 11/26 · a 20:00 5K takes 49.8.** The drop since November follows 17 days without cardio (Nov 27 – Dec 13). It may read slow runs 0.5–1 point low. Check the formula against the 5K on Fri 1/8 before changing it. Yardstick only: no pace, load or gate changes.
 
 ### 📊 WEEK REVIEW — Dec 21–27
 
@@ -2254,10 +2255,10 @@ CHECK = train through, run it honest, take a PR if it comes. Training paces off 
 | Day | Session | Notes |
 |---|---|---|
 | **Mon 12/28** | **✅ Gym #17 shoulder rehab — DONE** | 9:55→11:30. LPD 25 4×10 (6/6/6/7) **gate MET** · Row 25 3×12 (6/7/7) **gate MET** · Tib 6.8 3×24 (8/7/6) · Dead Bug 3×10/side (8/8/8). **13 sets · 2390 kg · avg RPE 6.92** · retro 6.5. Rehab: Lock 3 15/15/15 @ 6 · external rotation 1 kg 10/10 @ 6/6 · slow banded bench 6/6/6 @ 6/7/7 · dead hang 3×20 s feet down @ 5/5/6.5. **Right shoulder 0.5/10** (1.5 on Sun) · **shin clean #80** · bike 0 · creatine Y. **Next session bumps (Gym #18 Fri 1/1):** all rehab, dead hang, LPD 25, Tib 3×24 and Dead Bug **HOLD** · Row **↑ 27.5 3×12 only at shoulder 0/10 on arrival**. → `logs/sessions/2026-12-28_gym_upper.md` |
-| **Tue 12/29** | **Easy 5 k, HR gate 2 again — STAGED** | belt 7.0, step down at HR 148 · quads/calves ≥2 → REST · no shoulder rehab today → `logs/sessions/2026-12-29_run.md` |
-| Wed 12/30 | REST + home rehab | — |
-| Thu 12/31 | Easy 5 k + 4 strides | HR ≤150, cadence 166 |
-| Fri 1/1 | 🚲 4×4 VO2 calibration (owed) AM + Gym #18 rehab PM | watts per rep |
+| **Tue 12/29** | 🚲 **Bike, long climb ride — DONE (replaced easy 5 k)** | 11:58 · machine 48:54 · **avg 163 W / max 376** · incline avg 7.7% · **87 rpm avg** · HR 163/178 · ~37 min at HR ≥162, ~12 min at ≥172 · **same watts as 12/21 for twice as long** · continuous, 4×4 calibration still owed · **RPE 8 · shin clean #81** · **quads/hip flexors 2.5** · **right shoulder 0/10** (0.5 on Mon) · counts as this week's one ride → `logs/sessions/2026-12-29_bike.md` |
+| Wed 12/30 | **REST + home rehab — STAGED** | Lock 3 0 kg 1×15 per position @ ≤5 · external rotation 1 kg 2×10/side @ ≤6 · quads were 2.5 after the ride → `logs/sessions/2026-12-30_rest.md` |
+| Thu 12/31 | Easy 5 k + 4 strides = **HR gate 2 (moved from Tue)** | HR ≤150 until the strides, cadence 166, belt 7.0, step down at HR 148 · quads/calves ≥2 → 4 k, no strides |
+| Fri 1/1 | Gym #18 rehab | **no ride: this week's one ride was Tue** · 4×4 calibration waits, note watts per rep in the 3×4 min on Wed 1/6 |
 | Sat 1/2 | REST | — |
 | Sun 1/3 | Long easy 6–7 k | HR ≤150 the whole run |
 
