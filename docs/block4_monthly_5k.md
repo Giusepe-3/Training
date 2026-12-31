@@ -6,6 +6,8 @@
 
 **🔁 RE-SHAPED 2026-11-15 (user): "add cycling to my training but preserve my legs bone and train VO2 max"**, then the same day: **"organize for one ride, maximize for max vo2 max training."** → **3 RUN / 1 BIKE / 2 GYM / 2 REST.** **The one ride is the VO2 session (Fri, ridden fresh)**: highest aerobic stimulus, zero impact. **Run quality (Tue) is threshold only.** I-pace running is left only in the test-week sharpener. Wed stays REST. Running ceiling unchanged (~36 km/wk), and the bike never converts into run km.
 
+**🔁 RE-SHAPED 2026-12-31 (user): a session every day, 3 gym days, "manage intensity correctly so I don't get injured."** → **3 RUN / 1 BIKE / 3 GYM (light / main / medium), no blank rest day.** Full week from **Mon Jan 11**. Runs and the ride do not change. Spec → "The 3-gym week" below.
+
 ## Why this shape
 
 - **The deficit is still endurance, not speed.** 5K PR 25:58 predicts a ~1:59 HM; the actual HM was 2:09. Weekly aerobic volume is the biggest lever, so it rises every cycle. One quality session a week is on the run (threshold), and one is on the bike (VO2).
@@ -35,7 +37,49 @@ Run km = Tue quality (incl. WU/CD) + Thu easy + Sun long. **Bike column DORMANT 
 - **Upgrade rule:** a CHECK within 15 s of the PR makes the next cycle's 5K an ATTEMPT.
 - **Red flag:** a 5K more than 30 s slower than the last one with no illness or weather to explain it means fatigue. Repeat the cycle's volume, don't add.
 
-## Weekly template (class-fitted: Mon 12–17, Tue–Thu 8–12, Fri–Sun free) — 🔁 2026-11-15
+## The 3-gym week — 🔁 2026-12-31 (user), from Mon Jan 11 — REPLACES the table below for build weeks
+
+| Day | Session | Effort |
+|---|---|---|
+| Mon | Gym **LIGHT** AM, ~35 min | RPE ≤6 = the recovery day |
+| Tue | ⭐ Run threshold | hard |
+| Wed | Gym **MAIN** PM (after class), ~70 min | RPE ≤7 |
+| Thu | Easy run + strides | HR ≤150 |
+| Fri | 🚲 ⭐ Bike VO2 AM | hard |
+| Sat | Gym **MEDIUM**, ~50 min | RPE ≤7, tibialis ≤6 |
+| Sun | Long easy run | HR ≤150 |
+
+**Working sets (rehab and dead hang not counted):**
+
+| Lift | Mon LIGHT | Wed MAIN | Sat MEDIUM | Week |
+|---|---|---|---|---|
+| Press | none | Flat DB 3×10 | Incline DB 3×10 | 6 |
+| Lat Pulldown | none | 4×10 | 3×10 | 7 |
+| Barbell Row | 2×12, one step under Wed | 3×12 | none | 5 |
+| Tibialis Raise | 2×20 | 3×24 | 2×20 | 7 |
+| Core (Dead Bug, later Hanging Knee Raise) | 2 | 3 | 2 | 7 |
+| **Total** | **6** | **16** | **10** | **32** |
+
+- **32 sets a week is fewer than the 40 (2×20) held before the shoulder tweak.** Hold 32 for 3 clean weeks, then at most +2 sets a week. Ceiling 40.
+- **Every gym day:** Lock 3 + external rotation first, dead hang last. That covers the 3–4 rehab days a week, so no home rehab in a 3-gym week.
+- **A lift moves up at most once a week, on its main day** (Wed; Incline DB on Sat). Same gate: every set at the top of the range and RPE ≤7 → smallest step.
+- **All three days are upper only.** No leg work: Mon, Wed and Sat are the days the legs and shins rest.
+- **Press only at shoulder 0/10.** Until Flat DB and Incline DB are open, the slow banded bench fills the slot.
+
+**When to back off:**
+
+| Sign | Do |
+|---|---|
+| Slept under 6 h, or upper body soreness ≥2 | that gym day runs the LIGHT version |
+| Shoulder above 0/10 on arrival | no press, no pulldown, no full hang |
+| Shoulder above 1/10 | walk 30–45 min instead |
+| Two signs in one week (main lift over its RPE cap, easy-run HR +5 bpm at the same pace, quads or calves ≥2 on a run morning, shoulder pain) | next Monday's gym becomes a walk |
+| Pinpoint shin pain | no run, no tibialis; the rest of the gym stays |
+
+- **Cut order when something has to go:** Mon gym, then Sat gym. Never a run.
+- **5K weeks are the down week.** CHECK: Mon LIGHT, Wed 3×4 min ride, a walk the day before the 5K. ATTEMPT: Mon and Wed LIGHT, no ride, a walk the day before. No gym on a 5K day.
+
+## Weekly template (class-fitted: Mon 12–17, Tue–Thu 8–12, Fri–Sun free) — 🔁 2026-11-15 · build weeks superseded from Jan 11 by the 3-gym week above
 
 | Day | Build weeks 1–3 | Test week 4 |
 |---|---|---|

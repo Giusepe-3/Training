@@ -2250,17 +2250,17 @@ CHECK = train through, run it honest, take a PR if it comes. Training paces off 
 
 **Decisions:** Tue 12/29 = easy 5 k, no quality · Gym #17 stays rehab only · **5K CHECK moved from Sat 1/2 to Fri 1/8 (user).** Reason: no run quality since 11/24, four easy runs in a month, legs at 2. A 5K on 1/2 would read slow and cost a week. The whole cycle slides, so the ATTEMPT is Sat 2/6 and the last CHECK Sat 3/6.
 
-## BLOCK 4 — CYCLE 2 · Mon Dec 28 → Sun Jan 3 · ~16–17 run km
+## BLOCK 4 — CYCLE 2 · Mon Dec 28 → Sun Jan 3 · ~12 run km (Tue run became the climb ride)
 
 | Day | Session | Notes |
 |---|---|---|
 | **Mon 12/28** | **✅ Gym #17 shoulder rehab — DONE** | 9:55→11:30. LPD 25 4×10 (6/6/6/7) **gate MET** · Row 25 3×12 (6/7/7) **gate MET** · Tib 6.8 3×24 (8/7/6) · Dead Bug 3×10/side (8/8/8). **13 sets · 2390 kg · avg RPE 6.92** · retro 6.5. Rehab: Lock 3 15/15/15 @ 6 · external rotation 1 kg 10/10 @ 6/6 · slow banded bench 6/6/6 @ 6/7/7 · dead hang 3×20 s feet down @ 5/5/6.5. **Right shoulder 0.5/10** (1.5 on Sun) · **shin clean #80** · bike 0 · creatine Y. **Next session bumps (Gym #18 Fri 1/1):** all rehab, dead hang, LPD 25, Tib 3×24 and Dead Bug **HOLD** · Row **↑ 27.5 3×12 only at shoulder 0/10 on arrival**. → `logs/sessions/2026-12-28_gym_upper.md` |
 | **Tue 12/29** | 🚲 **Bike, long climb ride — DONE (replaced easy 5 k)** | 11:58 · machine 48:54 · **avg 163 W / max 376** · incline avg 7.7% · **87 rpm avg** · HR 163/178 · ~37 min at HR ≥162, ~12 min at ≥172 · **same watts as 12/21 for twice as long** · continuous, 4×4 calibration still owed · **RPE 8 · shin clean #81** · **quads/hip flexors 2.5** · **right shoulder 0/10** (0.5 on Mon) · counts as this week's one ride → `logs/sessions/2026-12-29_bike.md` |
-| Wed 12/30 | **REST + home rehab — STAGED** | Lock 3 0 kg 1×15 per position @ ≤5 · external rotation 1 kg 2×10/side @ ≤6 · quads were 2.5 after the ride → `logs/sessions/2026-12-30_rest.md` |
-| Thu 12/31 | Easy 5 k + 4 strides = **HR gate 2 (moved from Tue)** | HR ≤150 until the strides, cadence 166, belt 7.0, step down at HR 148 · quads/calves ≥2 → 4 k, no strides |
-| Fri 1/1 | Gym #18 rehab | **no ride: this week's one ride was Tue** · 4×4 calibration waits, note watts per rep in the 3×4 min on Wed 1/6 |
-| Sat 1/2 | REST | — |
-| Sun 1/3 | Long easy 6–7 k | HR ≤150 the whole run |
+| Wed 12/30 | **REST (Strava empty) · home rehab not reported** | Lock 3 0 kg 1×15 per position @ ≤5 · external rotation 1 kg 2×10/side @ ≤6 · quads were 2.5 after the ride → `logs/sessions/2026-12-30_rest.md` |
+| **Thu 12/31** | **✅ Gym #18 upper, shoulder rehab — DONE (moved from Fri, user)** | 11:25→12:30. LPD 25 4×10 (5/5/5/5) **gate MET** · Row 27.5 3×12 (6/6/6) **gate MET** · Tib 6.8 3×24 (7/7/8) · Dead Bug 3×10/side (6/8/8). **13 sets · 2480 kg · avg RPE 6.31** · retro 6.5. Rehab: Lock 3 15/15/15 @ 4 · external rotation 1 kg 10/10 @ 4/4 · slow banded bench 6/6/6 @ 7/6/6.5 · dead hang 3×20 s feet down @ 6/7/8 (over the cap). **Right shoulder 0/10, first pain 0 gym session since 12/24** · **shin clean #82** · bike 0 · creatine Y. **Next session bumps:** LPD **↑ 27.5** and Row **↑ 30**, both on Wed 1/13 (first MAIN day) · external rotation **↑ 2×15** · Tib 3×24, Dead Bug, Lock 3, dead hang feet down **HOLD** → `logs/sessions/2026-12-31_gym_upper.md` |
+| Fri 1/1 | Easy 5 k + 4 strides = **HR gate 2 (moved from Thu) — STAGED** | HR ≤150 until the strides, cadence 166, belt 7.0, step down at HR 148 · strides 20 s @ 12.0 km/h, 60 s walk · quads/calves 2 → 4 k, no strides; 3, short night or hungover → walk 30–45 min and gate 2 moves to Sun 1/3 · gym closed → outdoors · **no ride: this week's one ride was Tue**, 4×4 calibration waits, note watts per rep in the 3×4 min on Wed 1/6 → `logs/sessions/2027-01-01_run.md` |
+| Sat 1/2 | **Gym #19 upper, LIGHT (added 12/31, user wants 3 gym days)** | RPE ≤6, ~35 min · Lock 3 · external rotation 1 kg 2×15/side · Row 25 2×12 · Tib 6.8 2×20 · Dead Bug 2×10/side · dead hang 3×20 s feet down, more weight on the feet, RPE ≤6 · no pulldown, no press · shoulder above 0/10 → walk + home rehab instead |
+| Sun 1/3 | Long easy 6–7 k | HR ≤150 the whole run · = gate 2 if Fri became a walk · Sunday PM audit and week review |
 
 ## BLOCK 4 — CYCLE 2 · TEST WEEK — Mon Jan 4 → Sun Jan 10 · 🏁 5K CHECK Fri Jan 8
 
@@ -2268,10 +2268,12 @@ CHECK = train through, run it honest. Anchor stays P5 5:11 (PR 25:53).
 
 | Day | Session | Notes |
 |---|---|---|
-| Mon 1/4 | Gym #19 rehab upper, light | incline push-up 2×10 only at pain 0 · no legs |
+| Mon 1/4 | Gym #20 upper, LIGHT | same as Sat 1/2 + incline push-up 2×10 @ RPE ≤6 only at pain 0 · no legs |
 | Tue 1/5 | **Sharpener 3×1 k @ P5 5:11 (CEILING, never under 5:08)** | 2 k WU + 4 strides, 400 m jog, 1 k CD · HR gate not met by then → easy 5 k |
 | Wed 1/6 | 🚲 3×4 min @ RPE 8 | 3 min easy · quads ≥2 → skip it |
-| Thu 1/7 | REST | day before the 5K |
+| Thu 1/7 | Walk 20–30 min + home rehab | day before the 5K |
 | **Fri 1/8** | 🏁 **5K CHECK** | Ballerup track if dry and wind ≤6 m/s, else flat loop or treadmill 1% · km 1 at 5:11, never under 5:08 · push from 3 k · shin pinpoint or illness → no 5K |
-| Sat 1/9 | REST | earliest date for Flat DB Press, only at pain 0 → first try at the next gym |
+| Sat 1/9 | Gym #21 upper | **first Flat DB Press 7/DB 3×10 @ RPE ≤6, only at shoulder 0/10**, else slow banded bench · LPD 25 3×10 · Tib 2×20 @ ≤6 · core 2 sets · no legs |
 | Sun 1/10 | Easy 5 k | shin clean and calves/quads ≤1, else REST |
+
+**🔁 2026-12-31 (user): 3 gym days, a session every day.** From Mon Jan 11: Mon gym LIGHT · Tue threshold · Wed gym MAIN · Thu easy + strides · Fri bike VO2 · Sat gym MEDIUM · Sun long. 32 sets a week, down from 40. Sets, load rule and back-off table → `docs/block4_monthly_5k.md` § "The 3-gym week".
